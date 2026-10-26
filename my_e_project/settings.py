@@ -38,7 +38,7 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'shop',
-    'bootstrap5',
+    # 'bootstrap5',
     'cart',
 ]
 
